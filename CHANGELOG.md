@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.8] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.1.7, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#60)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#50)
+- chore(deps): Python-Abhaengigkeiten mit Hashes aktualisieren (#61)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#62)
+
+---
+
 ## [1.1.7] - 2026-12-05
 
 ### Changed
